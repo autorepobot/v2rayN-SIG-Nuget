@@ -565,11 +565,11 @@ jobs:
           mv nuget-cache-flat nuget-cache
           echo "Retained $count NuGet package archives (.nupkg/.snupkg only)"
 
-      - name: Download Microsoft.NET.ILLink.Tasks 10.0.15
+      - name: Download Microsoft.NET.ILLink.Tasks 10.0.116
         run: |
           curl -fL --retry 3 \
-            https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/10.0.15/microsoft.net.illink.tasks.10.0.15.nupkg \
-            -o nuget-cache/microsoft.net.illink.tasks.10.0.15.nupkg
+            https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/10.0.16/microsoft.net.illink.tasks.10.0.16.nupkg \
+            -o nuget-cache/microsoft.net.illink.tasks.10.0.16.nupkg
 
       - name: Compress NuGet cache
         run: |
