@@ -149,11 +149,11 @@ jobs:
 
           curl -fL \
             -o "$FEED/SkiaSharp.NativeAssets.Linux.${SKIA_VER}.nupkg" \
-            "https://github.com/autorepobot/SkiaSharp-ppc64le/releases/download/${RELEASE_TAG}/SkiaSharp.NativeAssets.Linux.${SKIA_VER}.nupkg"
+            "https://github.com/autorepobot/SkiaSharp-Prebuild/releases/download/${RELEASE_TAG}/SkiaSharp.NativeAssets.Linux.${SKIA_VER}.nupkg"
 
           curl -fL \
             -o "$FEED/HarfBuzzSharp.NativeAssets.Linux.${HARF_VER}.nupkg" \
-            "https://github.com/autorepobot/SkiaSharp-ppc64le/releases/download/${RELEASE_TAG}/HarfBuzzSharp.NativeAssets.Linux.${HARF_VER}.nupkg"
+            "https://github.com/autorepobot/SkiaSharp-Prebuild/releases/download/${RELEASE_TAG}/HarfBuzzSharp.NativeAssets.Linux.${HARF_VER}.nupkg"
 
           echo "Downloaded SkiaSharp/HarfBuzzSharp packages:"
           ls -lh "$FEED"
